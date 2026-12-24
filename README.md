@@ -1,1 +1,1 @@
-MY Django Project Build mu Ravitejs
+MY Django Project Build by Raviteja
